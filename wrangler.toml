@@ -1,0 +1,17 @@
+name = "event-ingestion-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+
+# D1 Database
+[[d1_databases]]
+binding = "DB"
+database_name = "event-ingestion"
+database_id = "a8dc2d4c-faa5-40f2-939f-cc44a4893403"
+
+# KV for caching API keys
+[[kv_namespaces]]
+binding = "KV"
+id = "95f061e4f78648e692c16a3930893e8d"
+
+[vars]
+RESEND_API_KEY = ""
